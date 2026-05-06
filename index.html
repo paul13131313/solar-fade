@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMIÈRE | 光に、溶けていく美しさ。</title>
+
+  <!-- OGP -->
+  <meta property="og:title" content="LUMIÈRE | 光に、溶けていく美しさ。" />
+  <meta property="og:description" content="1978年から続く、架空の化粧品ブランドのウェブサイト。" />
+  <meta property="og:image" content="https://paul13131313.github.io/solar-fade/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://paul13131313.github.io/solar-fade/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#b0cfe0" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+JP:wght@300;400&family=Noto+Sans+JP:wght@300;400;700;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- SVGフィルター定義：テキストかすれ用 -->
+  <svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="scratch" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.04 0.7" numOctaves="3" seed="8" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <filter id="scratch2" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.06 0.5" numOctaves="2" seed="21" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="4" xChannelSelector="G" yChannelSelector="R"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand text-dim">LUMIÈRE</div>
+      <nav class="nav text-faded">
+        <span class="nav-bold">ABOUT</span>
+        <span class="nav-bold">PRODUCTS</span>
+        <span class="nav-bold">STORY</span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="noise"></div>
+    <div class="hero-img-wrap">
+      <img class="hero-img faded-img" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=1400&q=60" alt="女性モデル" />
+    </div>
+    <div class="hero-inner">
+      <p class="hero-est text-faded">EST. 1978</p>
+      <h1 class="hero-title text-dim">BEAUTY</h1>
+      <p class="hero-sub text-faded">
+        南フランスの光のなかで生まれた、<br>
+        静かな美しさの物語。
+      </p>
+      <p class="hero-catch text-faded">「光に、溶けていく美しさ。」</p>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="section-label bold-gothic text-dim">PRODUCTS</div>
+    <div class="products-grid">
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img class="faded-img" src="https://images.unsplash.com/photo-1570194065650-d99fb4b8ccf0?w=600&q=60" alt="BLANC SÉRUM" />
+        </div>
+        <div class="product-info">
+          <p class="product-en bold-gothic text-dim">BLANC SÉRUM</p>
+          <p class="product-ja text-faded">ブランセラム</p>
+          <p class="product-desc text-burned">光を宿す美白美容液。肌の奥から透明感を引き出す。</p>
+          <p class="product-price bold-gothic text-faded">¥12,800</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img class="faded-img" src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&q=60" alt="EAU DOUCE" />
+        </div>
+        <div class="product-info">
+          <p class="product-en bold-gothic text-dim">EAU DOUCE</p>
+          <p class="product-ja text-faded">オードゥース</p>
+          <p class="product-desc text-burned">柔らかな水のような保湿化粧水。毛穴に静かにしみわたる。</p>
+          <p class="product-price bold-gothic text-faded">¥8,500</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img class="faded-img" src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=600&q=60" alt="VOILE CREAM" />
+        </div>
+        <div class="product-info">
+          <p class="product-en bold-gothic text-dim">VOILE CREAM</p>
+          <p class="product-ja text-faded">ヴォワルクリーム</p>
+          <p class="product-desc text-burned">薄いヴェールのようなUVクリーム。紫外線から肌を包む。</p>
+          <p class="product-price bold-gothic text-faded">¥9,200</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img class="faded-img" src="https://images.unsplash.com/photo-1631214524020-3c69b2e7d720?w=600&q=60" alt="LUMIÈRE ROUGE" />
+        </div>
+        <div class="product-info">
+          <p class="product-en bold-gothic text-dim">LUMIÈRE ROUGE</p>
+          <p class="product-ja text-faded">ルミエールルージュ</p>
+          <p class="product-desc text-burned">光を宿した口紅。唇に静かな色彩を灯す。</p>
+          <p class="product-price bold-gothic text-faded">¥6,800</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STORY：シアン背景で面積感 -->
+  <section class="story" id="story">
+    <div class="story-bg-text" aria-hidden="true">STORY</div>
+    <div class="section-label bold-gothic text-dim">STORY</div>
+    <div class="story-inner">
+      <p class="story-heading bold-gothic text-dim">
+        1978年、<br>南フランスの<br>小さな工房から——
+      </p>
+      <p class="story-body text-faded">
+        プロヴァンスの夏、窓から差し込む午後の光の中で、<br>
+        ひとりの調香師が<span class="text-dim bold-gothic">見つけた香りがあった。</span><br>
+        それは花でも果実でもなく、<br>
+        <span class="text-burned">ただ光そのものの匂いだった。</span>
+      </p>
+      <p class="story-body text-faded" style="margin-top: 2.4rem;">
+        LUMIÈREはその発見から生まれた。<br>
+        <span class="bold-gothic text-dim">肌に光を宿す</span>という、<span class="text-burned">ただひとつの哲学のために。</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- BRAND MESSAGE -->
+  <section class="message">
+    <div class="message-inner">
+      <p class="message-en text-ghost" aria-hidden="true">LUMIÈRE</p>
+      <p class="message-ja bold-gothic text-dim">あなたの肌に、光を。</p>
+      <p class="message-sub text-faded">Since 1978 · Grasse, France</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand bold-gothic text-faded">LUMIÈRE</p>
+      <p class="footer-address text-burned">
+        12 Rue de la Lumière, Grasse 06130, France（架空）
+      </p>
+      <p class="footer-copy text-burned">
+        © 1978–2024 LUMIÈRE. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
